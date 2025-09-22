@@ -1,0 +1,93 @@
+{
+  "sessionId": "session_nu7hsqgg0cdmfuz0q8i",
+  "projectKey": "demo_project_key_123",
+  "idx": 3,
+  "startTs": 10022,
+  "endTs": 15022,
+  "hasSnapshot": false,
+  "hash": "bc4e93f97ed1796d560111367d62812d0bf09817240a4ba8c5af91c929e8ff6a",
+  "prevHash": "e654c997f445e417013731453900e6b6575cc43c031305780850b2c2abdfe714",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "mouse",
+      "x": 219,
+      "y": 431,
+      "ts": 10070
+    },
+    {
+      "t": "mouse",
+      "x": 218,
+      "y": 432,
+      "ts": 10129
+    },
+    {
+      "t": "mouse",
+      "x": 218,
+      "y": 433,
+      "ts": 10212
+    },
+    {
+      "t": "click",
+      "x": 218,
+      "y": 435,
+      "ts": 10362,
+      "el": {
+        "tag": "INPUT"
+      }
+    },
+    {
+      "t": "mouse",
+      "x": 218,
+      "y": 435,
+      "ts": 11279
+    },
+    {
+      "t": "mouse",
+      "x": 220,
+      "y": 437,
+      "ts": 11338
+    },
+    {
+      "t": "mouse",
+      "x": 225,
+      "y": 449,
+      "ts": 11411
+    },
+    {
+      "t": "mouse",
+      "x": 225,
+      "y": 449,
+      "ts": 12633
+    },
+    {
+      "t": "mouse",
+      "x": 226,
+      "y": 448,
+      "ts": 12686
+    },
+    {
+      "t": "mouse",
+      "x": 225,
+      "y": 446,
+      "ts": 12739
+    },
+    {
+      "t": "mouse",
+      "x": 223,
+      "y": 446,
+      "ts": 12807
+    },
+    {
+      "t": "mouse",
+      "x": 221,
+      "y": 444,
+      "ts": 13244
+    }
+  ]
+}

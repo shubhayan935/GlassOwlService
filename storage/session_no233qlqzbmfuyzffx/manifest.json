@@ -1,0 +1,60 @@
+{
+  "sessionId": "session_no233qlqzbmfuyzffx",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536091363,
+  "lastActivity": 1758536127367,
+  "chunkCount": 7,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 5,
+      "hasSnapshot": true,
+      "events": 1
+    },
+    {
+      "idx": 1,
+      "startTs": 1015,
+      "endTs": 6015,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 2,
+      "startTs": 7003,
+      "endTs": 12003,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 3,
+      "startTs": 13006,
+      "endTs": 18006,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 4,
+      "startTs": 19001,
+      "endTs": 24001,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 5,
+      "startTs": 25002,
+      "endTs": 30002,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 6,
+      "startTs": 31002,
+      "endTs": 36002,
+      "hasSnapshot": false,
+      "events": 0
+    }
+  ]
+}

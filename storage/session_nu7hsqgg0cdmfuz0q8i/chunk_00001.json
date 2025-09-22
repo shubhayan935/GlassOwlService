@@ -1,0 +1,363 @@
+{
+  "sessionId": "session_nu7hsqgg0cdmfuz0q8i",
+  "projectKey": "demo_project_key_123",
+  "idx": 1,
+  "startTs": 20,
+  "endTs": 5020,
+  "hasSnapshot": false,
+  "hash": "e75d92b24d335618211a1b1e5baa9b9be363653373e0f934dad4f66faa0136ba",
+  "prevHash": "961cda217f70c5f00bd695e7794a29f5bb3753bd49d03b53819868df2a9311b9",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "mouse",
+      "x": 433,
+      "y": 381,
+      "ts": 621
+    },
+    {
+      "t": "mouse",
+      "x": 396,
+      "y": 387,
+      "ts": 674
+    },
+    {
+      "t": "mouse",
+      "x": 352,
+      "y": 387,
+      "ts": 732
+    },
+    {
+      "t": "mouse",
+      "x": 322,
+      "y": 388,
+      "ts": 787
+    },
+    {
+      "t": "mouse",
+      "x": 278,
+      "y": 388,
+      "ts": 839
+    },
+    {
+      "t": "mouse",
+      "x": 242,
+      "y": 389,
+      "ts": 891
+    },
+    {
+      "t": "mouse",
+      "x": 201,
+      "y": 389,
+      "ts": 943
+    },
+    {
+      "t": "mouse",
+      "x": 169,
+      "y": 390,
+      "ts": 997
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1075
+    },
+    {
+      "t": "mouse",
+      "x": 160,
+      "y": 390,
+      "ts": 1075
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1086
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1087
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1088
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        },
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1091
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1093
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1093
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1093
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1093
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1094
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1094
+    },
+    {
+      "t": "mouse",
+      "x": 146,
+      "y": 389,
+      "ts": 1132
+    },
+    {
+      "t": "click",
+      "x": 140,
+      "y": 389,
+      "ts": 1343,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "click",
+      "x": 140,
+      "y": 389,
+      "ts": 4406,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "click",
+      "x": 140,
+      "y": 389,
+      "ts": 5006,
+      "el": {
+        "tag": "BUTTON"
+      }
+    }
+  ]
+}

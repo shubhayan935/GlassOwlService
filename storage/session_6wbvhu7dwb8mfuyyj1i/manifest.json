@@ -1,0 +1,18 @@
+{
+  "sessionId": "session_6wbvhu7dwb8mfuyyj1i",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536049437,
+  "lastActivity": 1758536049437,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 12,
+      "hasSnapshot": true,
+      "events": 1
+    }
+  ]
+}

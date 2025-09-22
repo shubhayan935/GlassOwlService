@@ -1,0 +1,25 @@
+{
+  "sessionId": "session_juq3q1cjkmmfuyza1v",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536084368,
+  "lastActivity": 1758536090381,
+  "chunkCount": 2,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 3,
+      "hasSnapshot": true,
+      "events": 1
+    },
+    {
+      "idx": 1,
+      "startTs": 1002,
+      "endTs": 6002,
+      "hasSnapshot": false,
+      "events": 0
+    }
+  ]
+}

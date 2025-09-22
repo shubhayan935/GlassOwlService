@@ -1,0 +1,17 @@
+{
+  "sessionId": "session_yjct0bh0hqmfuyyxp0",
+  "projectKey": "demo_project_key_123",
+  "idx": 2,
+  "startTs": 7004,
+  "endTs": 12004,
+  "hasSnapshot": false,
+  "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "prevHash": "b0a948dc74493e4aee2afbeab0d6c820f8c8cb73e06224bdf18ab2af161a9a0d",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": []
+}

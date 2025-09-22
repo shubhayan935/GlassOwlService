@@ -1,0 +1,272 @@
+{
+  "sessionId": "session_nu7hsqgg0cdmfuz0q8i",
+  "projectKey": "demo_project_key_123",
+  "idx": 2,
+  "startTs": 5021,
+  "endTs": 10021,
+  "hasSnapshot": false,
+  "hash": "e654c997f445e417013731453900e6b6575cc43c031305780850b2c2abdfe714",
+  "prevHash": "e75d92b24d335618211a1b1e5baa9b9be363653373e0f934dad4f66faa0136ba",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "click",
+      "x": 140,
+      "y": 389,
+      "ts": 5420,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 6179
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 6194
+    },
+    {
+      "t": "mouse",
+      "x": 140,
+      "y": 389,
+      "ts": 7956
+    },
+    {
+      "t": "mouse",
+      "x": 152,
+      "y": 406,
+      "ts": 8014
+    },
+    {
+      "t": "mouse",
+      "x": 157,
+      "y": 415,
+      "ts": 8066
+    },
+    {
+      "t": "mouse",
+      "x": 159,
+      "y": 422,
+      "ts": 8119
+    },
+    {
+      "t": "mouse",
+      "x": 161,
+      "y": 427,
+      "ts": 8173
+    },
+    {
+      "t": "mouse",
+      "x": 162,
+      "y": 428,
+      "ts": 8262
+    },
+    {
+      "t": "mouse",
+      "x": 170,
+      "y": 421,
+      "ts": 8315
+    },
+    {
+      "t": "mouse",
+      "x": 177,
+      "y": 415,
+      "ts": 8368
+    },
+    {
+      "t": "mouse",
+      "x": 187,
+      "y": 404,
+      "ts": 8427
+    },
+    {
+      "t": "mouse",
+      "x": 193,
+      "y": 398,
+      "ts": 8480
+    },
+    {
+      "t": "mouse",
+      "x": 195,
+      "y": 396,
+      "ts": 8554
+    },
+    {
+      "t": "mouse",
+      "x": 196,
+      "y": 395,
+      "ts": 8608
+    },
+    {
+      "t": "mouse",
+      "x": 198,
+      "y": 393,
+      "ts": 8667
+    },
+    {
+      "t": "mouse",
+      "x": 200,
+      "y": 392,
+      "ts": 8719
+    },
+    {
+      "t": "click",
+      "x": 201,
+      "y": 391,
+      "ts": 8807,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "mouse",
+      "x": 201,
+      "y": 391,
+      "ts": 8921
+    },
+    {
+      "t": "mouse",
+      "x": 203,
+      "y": 392,
+      "ts": 8975
+    },
+    {
+      "t": "mouse",
+      "x": 244,
+      "y": 392,
+      "ts": 9028
+    },
+    {
+      "t": "mouse",
+      "x": 308,
+      "y": 392,
+      "ts": 9081
+    },
+    {
+      "t": "mouse",
+      "x": 363,
+      "y": 394,
+      "ts": 9133
+    },
+    {
+      "t": "mouse",
+      "x": 376,
+      "y": 396,
+      "ts": 9191
+    },
+    {
+      "t": "mouse",
+      "x": 380,
+      "y": 400,
+      "ts": 9245
+    },
+    {
+      "t": "mouse",
+      "x": 384,
+      "y": 403,
+      "ts": 9298
+    },
+    {
+      "t": "mouse",
+      "x": 384,
+      "y": 404,
+      "ts": 9373
+    },
+    {
+      "t": "scroll",
+      "x": 0,
+      "y": 10.5,
+      "ts": 9564
+    },
+    {
+      "t": "scroll",
+      "x": 0,
+      "y": 35.5,
+      "ts": 9664
+    },
+    {
+      "t": "mouse",
+      "x": 380,
+      "y": 406,
+      "ts": 9695
+    },
+    {
+      "t": "mouse",
+      "x": 331,
+      "y": 406,
+      "ts": 9748
+    },
+    {
+      "t": "mouse",
+      "x": 275,
+      "y": 409,
+      "ts": 9807
+    },
+    {
+      "t": "mouse",
+      "x": 251,
+      "y": 415,
+      "ts": 9859
+    },
+    {
+      "t": "mouse",
+      "x": 238,
+      "y": 419,
+      "ts": 9911
+    },
+    {
+      "t": "mouse",
+      "x": 226,
+      "y": 424,
+      "ts": 9966
+    },
+    {
+      "t": "mouse",
+      "x": 220,
+      "y": 429,
+      "ts": 10018
+    }
+  ]
+}

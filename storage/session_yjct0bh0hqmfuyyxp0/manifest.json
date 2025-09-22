@@ -1,0 +1,74 @@
+{
+  "sessionId": "session_yjct0bh0hqmfuyyxp0",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536068365,
+  "lastActivity": 1758536130659,
+  "chunkCount": 9,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 4,
+      "hasSnapshot": true,
+      "events": 1
+    },
+    {
+      "idx": 1,
+      "startTs": 1003,
+      "endTs": 6003,
+      "hasSnapshot": false,
+      "events": 1
+    },
+    {
+      "idx": 2,
+      "startTs": 7004,
+      "endTs": 12004,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 3,
+      "startTs": 13001,
+      "endTs": 18001,
+      "hasSnapshot": false,
+      "events": 1
+    },
+    {
+      "idx": 4,
+      "startTs": 18002,
+      "endTs": 23002,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 5,
+      "startTs": 24010,
+      "endTs": 29010,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 6,
+      "startTs": 29999,
+      "endTs": 34999,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 7,
+      "startTs": 36003,
+      "endTs": 41003,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 8,
+      "startTs": 57283,
+      "endTs": 62283,
+      "hasSnapshot": false,
+      "events": 0
+    }
+  ]
+}

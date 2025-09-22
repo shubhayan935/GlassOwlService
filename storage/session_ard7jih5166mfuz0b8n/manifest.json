@@ -1,0 +1,32 @@
+{
+  "sessionId": "session_ard7jih5166mfuz0b8n",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536131665,
+  "lastActivity": 1758536141691,
+  "chunkCount": 3,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 2,
+      "hasSnapshot": true,
+      "events": 1
+    },
+    {
+      "idx": 1,
+      "startTs": 13,
+      "endTs": 5013,
+      "hasSnapshot": false,
+      "events": 23
+    },
+    {
+      "idx": 2,
+      "startTs": 5016,
+      "endTs": 10016,
+      "hasSnapshot": false,
+      "events": 2
+    }
+  ]
+}

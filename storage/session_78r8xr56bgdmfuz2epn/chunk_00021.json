@@ -1,0 +1,72 @@
+{
+  "sessionId": "session_78r8xr56bgdmfuz2epn",
+  "projectKey": "demo_project_key_123",
+  "idx": 21,
+  "startTs": 411989,
+  "endTs": 416989,
+  "hasSnapshot": false,
+  "hash": "5767bcf3e6aa4a57afc849f898ad1f37bb58ebc4d571ec71f3e7ab030d4d026b",
+  "prevHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "mouse",
+      "x": 427,
+      "y": 9,
+      "ts": 414310
+    },
+    {
+      "t": "mouse",
+      "x": 434,
+      "y": 91,
+      "ts": 414366
+    },
+    {
+      "t": "mouse",
+      "x": 462,
+      "y": 159,
+      "ts": 414419
+    },
+    {
+      "t": "mouse",
+      "x": 506,
+      "y": 206,
+      "ts": 414471
+    },
+    {
+      "t": "mouse",
+      "x": 520,
+      "y": 222,
+      "ts": 415050
+    },
+    {
+      "t": "mouse",
+      "x": 520,
+      "y": 223,
+      "ts": 415101
+    },
+    {
+      "t": "mouse",
+      "x": 535,
+      "y": 230,
+      "ts": 415154
+    },
+    {
+      "t": "mouse",
+      "x": 595,
+      "y": 241,
+      "ts": 415207
+    },
+    {
+      "t": "mouse",
+      "x": 723,
+      "y": 245,
+      "ts": 415259
+    }
+  ]
+}

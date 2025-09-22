@@ -1,0 +1,40 @@
+{
+  "sessionId": "session_yjct0bh0hqmfuyyxp0",
+  "projectKey": "demo_project_key_123",
+  "idx": 3,
+  "startTs": 13001,
+  "endTs": 18001,
+  "hasSnapshot": false,
+  "hash": "cc4f8486553b0a7f6e3a331c42fd32e41ffd2651075eea0798eff45c4d95d1cd",
+  "prevHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "div#root",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "DIV",
+              "attributes": {
+                "style": "max-width: 800px; margin: 0px auto; padding: 20px;"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 15016
+    }
+  ]
+}

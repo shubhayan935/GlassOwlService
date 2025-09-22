@@ -1,0 +1,116 @@
+{
+  "sessionId": "session_nu7hsqgg0cdmfuz0q8i",
+  "projectKey": "demo_project_key_123",
+  "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e",
+  "userId": "demo_user_456",
+  "startedAt": 1758536151105,
+  "lastActivity": 1758536226398,
+  "chunkCount": 15,
+  "chunks": [
+    {
+      "idx": 0,
+      "startTs": 0,
+      "endTs": 1,
+      "hasSnapshot": true,
+      "events": 1
+    },
+    {
+      "idx": 1,
+      "startTs": 20,
+      "endTs": 5020,
+      "hasSnapshot": false,
+      "events": 24
+    },
+    {
+      "idx": 2,
+      "startTs": 5021,
+      "endTs": 10021,
+      "hasSnapshot": false,
+      "events": 36
+    },
+    {
+      "idx": 3,
+      "startTs": 10022,
+      "endTs": 15022,
+      "hasSnapshot": false,
+      "events": 12
+    },
+    {
+      "idx": 4,
+      "startTs": 15024,
+      "endTs": 20024,
+      "hasSnapshot": false,
+      "events": 1
+    },
+    {
+      "idx": 5,
+      "startTs": 20026,
+      "endTs": 25026,
+      "hasSnapshot": false,
+      "events": 16
+    },
+    {
+      "idx": 6,
+      "startTs": 25028,
+      "endTs": 30028,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 7,
+      "startTs": 30032,
+      "endTs": 35032,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 8,
+      "startTs": 35038,
+      "endTs": 40038,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 9,
+      "startTs": 40254,
+      "endTs": 45254,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 10,
+      "startTs": 46253,
+      "endTs": 51253,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 11,
+      "startTs": 52249,
+      "endTs": 57249,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 12,
+      "startTs": 58253,
+      "endTs": 63253,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 13,
+      "startTs": 64248,
+      "endTs": 69248,
+      "hasSnapshot": false,
+      "events": 0
+    },
+    {
+      "idx": 14,
+      "startTs": 70249,
+      "endTs": 75249,
+      "hasSnapshot": false,
+      "events": 0
+    }
+  ]
+}

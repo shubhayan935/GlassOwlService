@@ -1,0 +1,546 @@
+{
+  "sessionId": "session_qdxg5342qtmfuz0lto",
+  "projectKey": "demo_project_key_123",
+  "idx": 1,
+  "startTs": 19,
+  "endTs": 5019,
+  "hasSnapshot": false,
+  "hash": "15d4042fa7ba5ad89d430c0f577de04db39c286540e4174af261bb743cd8c69e",
+  "prevHash": "961cda217f70c5f00bd695e7794a29f5bb3753bd49d03b53819868df2a9311b9",
+  "designVersion": {
+    "dvf": "sha256:107183ec6f16e637e76a87424ed7620176eb27c06f93fc486d74cba0f4e61b9e"
+  },
+  "user": {
+    "id": "demo_user_456"
+  },
+  "events": [
+    {
+      "t": "mouse",
+      "x": 518,
+      "y": 516,
+      "ts": 145
+    },
+    {
+      "t": "mouse",
+      "x": 531,
+      "y": 524,
+      "ts": 198
+    },
+    {
+      "t": "mouse",
+      "x": 537,
+      "y": 528,
+      "ts": 557
+    },
+    {
+      "t": "mouse",
+      "x": 540,
+      "y": 523,
+      "ts": 637
+    },
+    {
+      "t": "mouse",
+      "x": 540,
+      "y": 521,
+      "ts": 691
+    },
+    {
+      "t": "mouse",
+      "x": 538,
+      "y": 512,
+      "ts": 744
+    },
+    {
+      "t": "mouse",
+      "x": 531,
+      "y": 501,
+      "ts": 804
+    },
+    {
+      "t": "mouse",
+      "x": 511,
+      "y": 483,
+      "ts": 856
+    },
+    {
+      "t": "mouse",
+      "x": 494,
+      "y": 469,
+      "ts": 908
+    },
+    {
+      "t": "mouse",
+      "x": 484,
+      "y": 461,
+      "ts": 960
+    },
+    {
+      "t": "mouse",
+      "x": 471,
+      "y": 453,
+      "ts": 1014
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1077
+    },
+    {
+      "t": "mouse",
+      "x": 438,
+      "y": 436,
+      "ts": 1077
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1094
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1095
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1097
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        },
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1100
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1102
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1102
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/js.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1102
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "removedNodes": [],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1102
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1104
+    },
+    {
+      "t": "mut",
+      "ops": [
+        {
+          "type": "childList",
+          "target": "",
+          "addedNodes": [],
+          "removedNodes": [
+            {
+              "type": "element",
+              "tag": "SCRIPT",
+              "attributes": {
+                "src": "chrome-extension://gppongmhjkpfnbhagpmjfkannfbllamg/js/dom.js"
+              }
+            }
+          ],
+          "attributeName": null,
+          "oldValue": null
+        }
+      ],
+      "ts": 1104
+    },
+    {
+      "t": "mouse",
+      "x": 392,
+      "y": 418,
+      "ts": 1139
+    },
+    {
+      "t": "mouse",
+      "x": 330,
+      "y": 393,
+      "ts": 1193
+    },
+    {
+      "t": "mouse",
+      "x": 299,
+      "y": 373,
+      "ts": 1246
+    },
+    {
+      "t": "mouse",
+      "x": 284,
+      "y": 362,
+      "ts": 1305
+    },
+    {
+      "t": "mouse",
+      "x": 269,
+      "y": 361,
+      "ts": 1358
+    },
+    {
+      "t": "mouse",
+      "x": 251,
+      "y": 370,
+      "ts": 1410
+    },
+    {
+      "t": "mouse",
+      "x": 258,
+      "y": 376,
+      "ts": 1463
+    },
+    {
+      "t": "mouse",
+      "x": 295,
+      "y": 392,
+      "ts": 1515
+    },
+    {
+      "t": "mouse",
+      "x": 295,
+      "y": 392,
+      "ts": 1748
+    },
+    {
+      "t": "mouse",
+      "x": 271,
+      "y": 401,
+      "ts": 1801
+    },
+    {
+      "t": "mouse",
+      "x": 254,
+      "y": 405,
+      "ts": 1852
+    },
+    {
+      "t": "mouse",
+      "x": 253,
+      "y": 405,
+      "ts": 1906
+    },
+    {
+      "t": "mouse",
+      "x": 251,
+      "y": 402,
+      "ts": 1958
+    },
+    {
+      "t": "mouse",
+      "x": 250,
+      "y": 399,
+      "ts": 2012
+    },
+    {
+      "t": "mouse",
+      "x": 251,
+      "y": 376,
+      "ts": 2070
+    },
+    {
+      "t": "mouse",
+      "x": 252,
+      "y": 370,
+      "ts": 2138
+    },
+    {
+      "t": "mouse",
+      "x": 250,
+      "y": 370,
+      "ts": 2191
+    },
+    {
+      "t": "mouse",
+      "x": 237,
+      "y": 375,
+      "ts": 2246
+    },
+    {
+      "t": "mouse",
+      "x": 228,
+      "y": 380,
+      "ts": 2304
+    },
+    {
+      "t": "mouse",
+      "x": 203,
+      "y": 383,
+      "ts": 2355
+    },
+    {
+      "t": "mouse",
+      "x": 167,
+      "y": 384,
+      "ts": 2408
+    },
+    {
+      "t": "mouse",
+      "x": 133,
+      "y": 383,
+      "ts": 2460
+    },
+    {
+      "t": "click",
+      "x": 125,
+      "y": 382,
+      "ts": 3465,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "click",
+      "x": 125,
+      "y": 382,
+      "ts": 3891,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "click",
+      "x": 125,
+      "y": 382,
+      "ts": 4078,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "click",
+      "x": 125,
+      "y": 382,
+      "ts": 4298,
+      "el": {
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "t": "mouse",
+      "x": 126,
+      "y": 382,
+      "ts": 4797
+    },
+    {
+      "t": "mouse",
+      "x": 178,
+      "y": 382,
+      "ts": 4854
+    },
+    {
+      "t": "mouse",
+      "x": 266,
+      "y": 382,
+      "ts": 4905
+    },
+    {
+      "t": "mouse",
+      "x": 374,
+      "y": 382,
+      "ts": 4959
+    },
+    {
+      "t": "mouse",
+      "x": 432,
+      "y": 381,
+      "ts": 5012
+    }
+  ]
+}

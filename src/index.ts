@@ -120,7 +120,7 @@ app.post('/ingest', (req, res) => {
 });
 
 // Get sessions list
-app.get('/sessions', (req, res) => {
+app.get('/sessions', (_req, res) => {
   const sessionList = Array.from(sessions.values()).map(session => ({
     sessionId: session.sessionId,
     projectKey: session.projectKey,
@@ -160,7 +160,7 @@ app.get('/sessions/:sessionId', (req, res) => {
 });
 
 // Health check
-app.get('/health', (req, res) => {
+app.get('/health', (_req, res) => {
   res.json({
     status: 'ok',
     timestamp: Date.now(),
